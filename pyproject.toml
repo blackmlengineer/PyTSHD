@@ -1,0 +1,22 @@
+[project]
+name = "pytshd"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "nltk (>=3.9.2,<4.0.0)",
+    "docx2txt (>=0.9,<0.10)",
+    "pypdf2 (>=3.0.1,<4.0.0)",
+    "chardet (>=5.2.0,<6.0.0)",
+    "html2text (>=2025.4.15,<2026.0.0)",
+    "requests (>=2.32.5,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

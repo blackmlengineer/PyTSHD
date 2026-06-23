@@ -1,0 +1,13 @@
+{
+	"cue_phrases" : {
+		"about the" : "Description",
+		"will do" : "Responsibilities",
+		"we offer" : "Benefits",
+		"to apply" : "How To Apply",
+		"requir skill" : "Skills"
+	},
+	"cue_words" : {
+		"respons" : "Responsibilities",
+		"skills" : "Skills"
+	}
+}
